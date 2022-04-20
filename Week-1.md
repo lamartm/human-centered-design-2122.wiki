@@ -7,5 +7,6 @@ Dit zijn de vragen die ik hem ging stellen:
 * Van welke locaties reis je naar werk toe?
 * Heb je vaste tijden en dagen waarin je naar werk gaat? Veranderen deze vaste tijden en dagen soms?
 * Welke manier gebruik je het liefst tijdens het navigeren van een site? Is het door te tabben door de site heen, of eerder je touchpad te gebruiken?
+* Wat voor problemen kom je nu tegen tijdens het plannen van een trip
 
 De prototype die ik voor nu had gemaakt was om te kijken welke type input of manier hij het meest prettig vindt om te gebruiken.
